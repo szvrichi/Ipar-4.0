@@ -1,0 +1,20 @@
+{
+  "strategia": "B",
+  "feldolgozott_lepes": 11520,
+  "semahibak": [
+    "nem JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+    "hibás mértékegység (várt: °C)",
+    "fizikailag lehetetlen hőmérséklet"
+  ],
+  "erzekelohibas_meres": 413,
+  "erzekelohiba_elso_utolso": [
+    [
+      3312,
+      "Z2"
+    ],
+    [
+      3743,
+      "Z2"
+    ]
+  ]
+}

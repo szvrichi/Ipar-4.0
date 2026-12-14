@@ -1,0 +1,411 @@
+{
+  "K1_A": {
+    "mag": 2026,
+    "qos": 1,
+    "lepesek": 11520,
+    "eltelt_s": 25.41,
+    "hibak": {
+      "meres_vesztes": 0.0,
+      "parancs_vesztes": 0.0,
+      "kesleltetes": 0,
+      "kieses": [],
+      "erzekelo_hiba": [],
+      "watchdog": 10
+    },
+    "korut_ms": {
+      "p50": 1.4593,
+      "p95": 1.924705,
+      "p99": 13.128148,
+      "max": 30.5014
+    },
+    "hianyzo_parancs": 0,
+    "semahibak": [],
+    "watchdog_esemenyek": 0,
+    "zonak": {
+      "Z1": {
+        "futes_kwh": 61.41307401613282,
+        "ventilator_kwh": 4.583333333334664,
+        "futes_kwh_m2": 1.5353268504033204,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 167.0,
+        "szelep_ut_szazalek": 16700.0,
+        "fokozat_kapcsolas": 10.0,
+        "jelenleti_perc": 2794.0
+      },
+      "Z2": {
+        "futes_kwh": 65.39990124826025,
+        "ventilator_kwh": 4.583333333334664,
+        "futes_kwh_m2": 1.6349975312065061,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 158.0,
+        "szelep_ut_szazalek": 15800.0,
+        "fokozat_kapcsolas": 10.0,
+        "jelenleti_perc": 2667.0
+      },
+      "Z3": {
+        "futes_kwh": 53.8419514235341,
+        "ventilator_kwh": 4.583333333334664,
+        "futes_kwh_m2": 1.495609761764836,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 145.0,
+        "szelep_ut_szazalek": 14500.0,
+        "fokozat_kapcsolas": 10.0,
+        "jelenleti_perc": 2741.0
+      },
+      "Z4": {
+        "futes_kwh": 61.66930420690902,
+        "ventilator_kwh": 4.583333333334664,
+        "futes_kwh_m2": 2.055643473563634,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 196.0,
+        "szelep_ut_szazalek": 19600.0,
+        "fokozat_kapcsolas": 10.0,
+        "jelenleti_perc": 660.0
+      }
+    },
+    "szabalyozo": {
+      "strategia": "A",
+      "feldolgozott_lepes": 11520,
+      "semahibak": [],
+      "erzekelohibas_meres": 0,
+      "erzekelohiba_elso_utolso": null
+    },
+    "referencia": {
+      "t_levego": true,
+      "co2": true,
+      "szelep": true,
+      "fokozat": true
+    }
+  },
+  "K2_B": {
+    "mag": 2026,
+    "qos": 1,
+    "lepesek": 11520,
+    "eltelt_s": 27.36,
+    "hibak": {
+      "meres_vesztes": 0.0,
+      "parancs_vesztes": 0.0,
+      "kesleltetes": 0,
+      "kieses": [],
+      "erzekelo_hiba": [],
+      "watchdog": 10
+    },
+    "korut_ms": {
+      "p50": 1.5715,
+      "p95": 2.1028299999999995,
+      "p99": 14.266738999999983,
+      "max": 25.7619
+    },
+    "hianyzo_parancs": 0,
+    "semahibak": [],
+    "watchdog_esemenyek": 0,
+    "zonak": {
+      "Z1": {
+        "futes_kwh": 52.41371065363107,
+        "ventilator_kwh": 2.636111111111517,
+        "futes_kwh_m2": 1.3103427663407767,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 202.0,
+        "szelep_ut_szazalek": 15445.0,
+        "fokozat_kapcsolas": 58.0,
+        "jelenleti_perc": 2794.0
+      },
+      "Z2": {
+        "futes_kwh": 53.78019167468833,
+        "ventilator_kwh": 2.0562500000003117,
+        "futes_kwh_m2": 1.3445047918672084,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 172.0,
+        "szelep_ut_szazalek": 15590.0,
+        "fokozat_kapcsolas": 42.0,
+        "jelenleti_perc": 2667.0
+      },
+      "Z3": {
+        "futes_kwh": 44.484232350065604,
+        "ventilator_kwh": 2.4229166666672493,
+        "futes_kwh_m2": 1.2356731208351557,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 196.0,
+        "szelep_ut_szazalek": 13770.0,
+        "fokozat_kapcsolas": 66.0,
+        "jelenleti_perc": 2741.0
+      },
+      "Z4": {
+        "futes_kwh": 43.720782054329604,
+        "ventilator_kwh": 1.139236111111145,
+        "futes_kwh_m2": 1.4573594018109868,
+        "homerseklet_perc": 4.0,
+        "hideg_perc": 4.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.31666666666666665,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.002440879648293581,
+        "szelep_kapcsolas": 318.0,
+        "szelep_ut_szazalek": 18135.0,
+        "fokozat_kapcsolas": 68.0,
+        "jelenleti_perc": 660.0
+      }
+    },
+    "szabalyozo": {
+      "strategia": "B",
+      "feldolgozott_lepes": 11520,
+      "semahibak": [],
+      "erzekelohibas_meres": 0,
+      "erzekelohiba_elso_utolso": null
+    },
+    "referencia": {
+      "t_levego": true,
+      "co2": true,
+      "szelep": true,
+      "fokozat": true
+    }
+  },
+  "K3_B_hibak": {
+    "mag": 2026,
+    "qos": 1,
+    "lepesek": 11520,
+    "eltelt_s": 26.39,
+    "hibak": {
+      "meres_vesztes": 0.05,
+      "parancs_vesztes": 0.2,
+      "kesleltetes": 5,
+      "kieses": [
+        "3.208:3.292"
+      ],
+      "erzekelo_hiba": [
+        "Z2:co2:2.3:2.6"
+      ],
+      "watchdog": 10
+    },
+    "korut_ms": {
+      "p50": 1.5169,
+      "p95": 1.920974999999999,
+      "p99": 14.109589999999981,
+      "max": 33.2551
+    },
+    "hianyzo_parancs": 0,
+    "semahibak": [],
+    "watchdog_esemenyek": 4,
+    "zonak": {
+      "Z1": {
+        "futes_kwh": 52.622375173795284,
+        "ventilator_kwh": 2.7048611111114407,
+        "futes_kwh_m2": 1.315559379344882,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 140.0,
+        "szelep_ut_szazalek": 11505.0,
+        "fokozat_kapcsolas": 46.0,
+        "jelenleti_perc": 2794.0
+      },
+      "Z2": {
+        "futes_kwh": 55.35886744036955,
+        "ventilator_kwh": 2.472222222222705,
+        "futes_kwh_m2": 1.3839716860092388,
+        "homerseklet_perc": 3.0,
+        "hideg_perc": 3.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.05,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0006269408226965941,
+        "szelep_kapcsolas": 118.0,
+        "szelep_ut_szazalek": 11950.0,
+        "fokozat_kapcsolas": 31.0,
+        "jelenleti_perc": 2667.0
+      },
+      "Z3": {
+        "futes_kwh": 44.76141225944893,
+        "ventilator_kwh": 2.4979166666671246,
+        "futes_kwh_m2": 1.2433725627624703,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 112.0,
+        "szelep_ut_szazalek": 9830.0,
+        "fokozat_kapcsolas": 48.0,
+        "jelenleti_perc": 2741.0
+      },
+      "Z4": {
+        "futes_kwh": 44.128460463518294,
+        "ventilator_kwh": 1.1996527777778174,
+        "futes_kwh_m2": 1.4709486821172766,
+        "homerseklet_perc": 4.0,
+        "hideg_perc": 4.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.3333333333333333,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.003625378380545641,
+        "szelep_kapcsolas": 226.0,
+        "szelep_ut_szazalek": 14025.0,
+        "fokozat_kapcsolas": 50.0,
+        "jelenleti_perc": 660.0
+      }
+    },
+    "szabalyozo": {
+      "strategia": "B",
+      "feldolgozott_lepes": 11520,
+      "semahibak": [
+        "nem JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+        "hibás mértékegység (várt: °C)",
+        "fizikailag lehetetlen hőmérséklet"
+      ],
+      "erzekelohibas_meres": 413,
+      "erzekelohiba_elso_utolso": [
+        [
+          3312,
+          "Z2"
+        ],
+        [
+          3743,
+          "Z2"
+        ]
+      ]
+    },
+    "referencia": {
+      "t_levego": true,
+      "co2": true,
+      "szelep": true,
+      "fokozat": true
+    }
+  },
+  "K4_B_qos0": {
+    "mag": 2026,
+    "qos": 0,
+    "lepesek": 11520,
+    "eltelt_s": 15.43,
+    "hibak": {
+      "meres_vesztes": 0.0,
+      "parancs_vesztes": 0.0,
+      "kesleltetes": 0,
+      "kieses": [],
+      "erzekelo_hiba": [],
+      "watchdog": 10
+    },
+    "korut_ms": {
+      "p50": 0.9591,
+      "p95": 1.2650099999999997,
+      "p99": 1.5007669999999995,
+      "max": 10.1207
+    },
+    "hianyzo_parancs": 0,
+    "semahibak": [],
+    "watchdog_esemenyek": 0,
+    "zonak": {
+      "Z1": {
+        "futes_kwh": 52.41371065363107,
+        "ventilator_kwh": 2.636111111111517,
+        "futes_kwh_m2": 1.3103427663407767,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 202.0,
+        "szelep_ut_szazalek": 15445.0,
+        "fokozat_kapcsolas": 58.0,
+        "jelenleti_perc": 2794.0
+      },
+      "Z2": {
+        "futes_kwh": 53.78019167468833,
+        "ventilator_kwh": 2.0562500000003117,
+        "futes_kwh_m2": 1.3445047918672084,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 172.0,
+        "szelep_ut_szazalek": 15590.0,
+        "fokozat_kapcsolas": 42.0,
+        "jelenleti_perc": 2667.0
+      },
+      "Z3": {
+        "futes_kwh": 44.484232350065604,
+        "ventilator_kwh": 2.4229166666672493,
+        "futes_kwh_m2": 1.2356731208351557,
+        "homerseklet_perc": 0.0,
+        "hideg_perc": 0.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.0,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.0,
+        "szelep_kapcsolas": 196.0,
+        "szelep_ut_szazalek": 13770.0,
+        "fokozat_kapcsolas": 66.0,
+        "jelenleti_perc": 2741.0
+      },
+      "Z4": {
+        "futes_kwh": 43.720782054329604,
+        "ventilator_kwh": 1.139236111111145,
+        "futes_kwh_m2": 1.4573594018109868,
+        "homerseklet_perc": 4.0,
+        "hideg_perc": 4.0,
+        "co2_perc": 0.0,
+        "homerseklet_szemelyora": 0.31666666666666665,
+        "co2_szemelyora": 0.0,
+        "foghiany_fokora": 0.002440879648293581,
+        "szelep_kapcsolas": 318.0,
+        "szelep_ut_szazalek": 18135.0,
+        "fokozat_kapcsolas": 68.0,
+        "jelenleti_perc": 660.0
+      }
+    },
+    "szabalyozo": {
+      "strategia": "B",
+      "feldolgozott_lepes": 11520,
+      "semahibak": [],
+      "erzekelohibas_meres": 0,
+      "erzekelohiba_elso_utolso": null
+    },
+    "referencia": {
+      "t_levego": true,
+      "co2": true,
+      "szelep": true,
+      "fokozat": true
+    }
+  }
+}

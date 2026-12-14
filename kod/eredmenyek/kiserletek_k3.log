@@ -1,0 +1,5 @@
+[K3_B_hibak] {"lepesek": 11520, "eltelt_s": 26.39, "korut_ms": {"p50": 1.5169, "p95": 1.920974999999999, "p99": 14.109589999999981, "max": 33.2551}, "hianyzo_parancs": 0, "watchdog_esemenyek": 4}
+K1_A referencia: {'t_levego': True, 'co2': True, 'szelep': True, 'fokozat': True} körút p50/p99 [ms]: 1.46 13.13
+K2_B referencia: {'t_levego': True, 'co2': True, 'szelep': True, 'fokozat': True} körút p50/p99 [ms]: 1.57 14.27
+K3_B_hibak referencia: {'t_levego': True, 'co2': True, 'szelep': True, 'fokozat': True} körút p50/p99 [ms]: 1.52 14.11
+K4_B_qos0 referencia: {'t_levego': True, 'co2': True, 'szelep': True, 'fokozat': True} körút p50/p99 [ms]: 0.96 1.5

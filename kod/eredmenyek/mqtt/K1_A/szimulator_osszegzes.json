@@ -1,0 +1,85 @@
+{
+  "mag": 2026,
+  "qos": 1,
+  "lepesek": 11520,
+  "eltelt_s": 25.41,
+  "hibak": {
+    "meres_vesztes": 0.0,
+    "parancs_vesztes": 0.0,
+    "kesleltetes": 0,
+    "kieses": [],
+    "erzekelo_hiba": [],
+    "watchdog": 10
+  },
+  "korut_ms": {
+    "p50": 1.4593,
+    "p95": 1.924705,
+    "p99": 13.128148,
+    "max": 30.5014
+  },
+  "hianyzo_parancs": 0,
+  "semahibak": [],
+  "watchdog_esemenyek": 0,
+  "zonak": {
+    "Z1": {
+      "futes_kwh": 61.41307401613282,
+      "ventilator_kwh": 4.583333333334664,
+      "futes_kwh_m2": 1.5353268504033204,
+      "homerseklet_perc": 0.0,
+      "hideg_perc": 0.0,
+      "co2_perc": 0.0,
+      "homerseklet_szemelyora": 0.0,
+      "co2_szemelyora": 0.0,
+      "foghiany_fokora": 0.0,
+      "szelep_kapcsolas": 167.0,
+      "szelep_ut_szazalek": 16700.0,
+      "fokozat_kapcsolas": 10.0,
+      "jelenleti_perc": 2794.0
+    },
+    "Z2": {
+      "futes_kwh": 65.39990124826025,
+      "ventilator_kwh": 4.583333333334664,
+      "futes_kwh_m2": 1.6349975312065061,
+      "homerseklet_perc": 0.0,
+      "hideg_perc": 0.0,
+      "co2_perc": 0.0,
+      "homerseklet_szemelyora": 0.0,
+      "co2_szemelyora": 0.0,
+      "foghiany_fokora": 0.0,
+      "szelep_kapcsolas": 158.0,
+      "szelep_ut_szazalek": 15800.0,
+      "fokozat_kapcsolas": 10.0,
+      "jelenleti_perc": 2667.0
+    },
+    "Z3": {
+      "futes_kwh": 53.8419514235341,
+      "ventilator_kwh": 4.583333333334664,
+      "futes_kwh_m2": 1.495609761764836,
+      "homerseklet_perc": 0.0,
+      "hideg_perc": 0.0,
+      "co2_perc": 0.0,
+      "homerseklet_szemelyora": 0.0,
+      "co2_szemelyora": 0.0,
+      "foghiany_fokora": 0.0,
+      "szelep_kapcsolas": 145.0,
+      "szelep_ut_szazalek": 14500.0,
+      "fokozat_kapcsolas": 10.0,
+      "jelenleti_perc": 2741.0
+    },
+    "Z4": {
+      "futes_kwh": 61.66930420690902,
+      "ventilator_kwh": 4.583333333334664,
+      "futes_kwh_m2": 2.055643473563634,
+      "homerseklet_perc": 0.0,
+      "hideg_perc": 0.0,
+      "co2_perc": 0.0,
+      "homerseklet_szemelyora": 0.0,
+      "co2_szemelyora": 0.0,
+      "foghiany_fokora": 0.0,
+      "szelep_kapcsolas": 196.0,
+      "szelep_ut_szazalek": 19600.0,
+      "fokozat_kapcsolas": 10.0,
+      "jelenleti_perc": 660.0
+    }
+  }
+}
